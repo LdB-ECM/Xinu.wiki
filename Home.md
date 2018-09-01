@@ -19,7 +19,7 @@ The pl011 serial driver has the FIFO buffer off, the code explains they had issu
 
 Compare that to Pi's that use the miniuart output for the same transmission
 >
->    795 Characters Output
+>      794 Characters Output
 >
 >     10 Characters Input
 >
@@ -27,7 +27,7 @@ Compare that to Pi's that use the miniuart output for the same transmission
 >
 >      0 Receiver Error Count
 >
->      111 Output IRQ Count
+>     111 Output IRQ Count
 >
 >     10 Input IRQ Count
 >
