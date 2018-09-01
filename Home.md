@@ -27,7 +27,7 @@ Compare that to Pi's that use the miniuart output for the same transmission
 >
 >      0 Receiver Error Count
 >
->    111 Output IRQ Count
+>      111 Output IRQ Count
 >
 >     10 Input IRQ Count
 >
