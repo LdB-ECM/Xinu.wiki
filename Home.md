@@ -1,5 +1,9 @@
 Welcome to the Xinu 3.0 Alpha wiki!
 
+### **1st Sept 2018:**
+>
+> LAN78xx driver of the Pi3B+ is working nicely but enumeration of the USB is slow. It is actually the USB code enumeration nothing to do with the LAN78xx. It is no faster if you leave the LAN driver out. There is two onboard hubs on the Pi3B+ and it is possible something to do with that I will leave it as a note to look at if I am in the DWC code again.
+
 ### **24th Aug 2018:**
 non C standard <stddef.h> is dead now inserting all the standard defintions.
 >
