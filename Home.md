@@ -1,6 +1,6 @@
 Welcome to the Xinu 3.0 Alpha wiki!
 
-**24th Aug 2018:**
+### **24th Aug 2018:**
 non C standard <stddef.h> is dead now inserting all the standard defintions.
 The pl011 serial driver has the FIFO buffer off, the code explains they had issues but I need to look at it. You get rather heavy irq use for transmission as in 1 irq per byte
 > .STATISTICS:
