@@ -2,7 +2,7 @@ Welcome to the Xinu 3.0 Alpha wiki!
 
 ### **9th Sept 2018:**
 >
-I have started the process to bring the other cores online on multicore Pi boards. The first hurdle I have ran into is the queue system which is a hideous macro code setup in "queue.h". I guess at the time it was considered neat and compact but it makes trying to get multicore thread safety thru that section hard. I am looking at what linux does but there seems to be change even there but I will choose 1 and implement other may choose to do there own. 
+I have started the process to bring the other cores online on multicore Pi boards. The first hurdle I have ran into is the queue system which is a hideous macro code setup in "queue.h". I guess at the time it was considered neat and compact but it makes trying to get multicore thread safety thru that section hard. I am looking at what linux does but there seems to be change even there but I will choose 1 and implement ... others may choose to do there own. 
 
 ### **6th Sept 2018:**
 >
