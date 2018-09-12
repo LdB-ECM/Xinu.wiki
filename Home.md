@@ -1,5 +1,9 @@
 Welcome to the Xinu 3.0 Alpha wiki!
 
+### **12th Sept 2018:**
+>
+Queue code done. So I ended up changing the code to a simple stack based queue system. Still not sure about it as it does bubble sorting on the way in and out. The original queue system used more traditional double link list (all be it used array index rather than pointers). 
+
 ### **9th Sept 2018:**
 >
 I have started the process to bring the other cores online on multicore Pi boards. The first hurdle I have ran into is the queue system which is a hideous macro code setup in "queue.h". I guess at the time it was considered neat and compact but it makes trying to get multicore thread safety thru that section hard. I am looking at what linux does but there seems to be change even there but I will choose 1 and implement ... others may choose to do there own. 
