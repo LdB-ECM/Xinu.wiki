@@ -1,5 +1,13 @@
 Welcome to the Xinu 3.0 Alpha wiki!
 
+### **18th Sept 2018:**
+>
+Initial changes to USB buffer memory allocation started which has some shortcomings. These are actually noted in the comments in Usbcore.c and rather than just notice the comments I set about fixing them.
+
+### **15th Sept 2018:**
+>
+With feedback from cwsreck from the PI forum there was an issue with PiZeroW. This actually turned out to be a problem with all Pi models not featuring the ethernet being PiZero, PiZeroW, Compute Module, Compute Module3. Having debugged the issue with his help and then purchasing a PiZeroW I have checked all code is compatible. I also changed several files which were incorrect with linux make with his help. 
+
 ### **12th Sept 2018:**
 >
 Queue code done. So I ended up changing the code to a simple stack based queue system. Still not sure about it as it does bubble sorting on the way in and out. The original queue system used more traditional double link list (all be it used array index rather than pointers). 
