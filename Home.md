@@ -11,6 +11,8 @@ disables and multiple restores one after another, there is no required pairing.
 My preferred option I am going to try is make two functions ENTER_KERNEL_CRITICAL_SECTION and EXIT_KERNEL_CRITICAL_SECTION which will have an internal pairing mechanism. Call two of either in a row will assert an error. On the existing implementation ENTER_KERNEL_CRITICAL_SECTION will simply call disable() but hold the interrupt mask internally. The calling EXIT_KERNEL_CRITICAL_SECTION will restore the held mask.
 
 On the multicore platform obviously there is a very different implementation of these calls which stops the scheduler and cores doing bad things.
+
+I have also found the problem with testsuite on the LAN78xx ethernet driver I created for the Pi3B+. The loopback mode is failing to set, reading the datasheet I may have to take the TX & RX enable lines down while I enter the mode. Anyhow it is something quirky with a couple of registers so it should be able to be fixed. 
    
 
 ### **18th Sept 2018:**
