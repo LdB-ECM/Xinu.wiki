@@ -1,5 +1,18 @@
 Welcome to the Xinu 3.0 Alpha wiki!
 
+### **20th Sept 2018:**
+>
+I was trying to bring the multiple cores of the Pi2/3 online into xinu and ran into an issue.
+On the existing system you execute a critical section stopping the task switcher via the disable() call, 
+you then come back to normal operation via a restore. Strangely disable gives you the interrupt masks,
+meaning you could play around with them locally before restoring. I am not sure if an implementation did it but for what I am going to do that implementation would be dead. The other part is in my opinion a bug you can do multiple
+disables and multiple restores one after another, there is no required pairing. 
+
+My preferred option I am going to try is make two functions ENTER_KERNEL_CRITICAL_SECTION and EXIT_KERNEL_CRITICAL_SECTION which will have an internal pairing mechanism. Call two of either in a row will assert an error. On the existing implementation ENTER_KERNEL_CRITICAL_SECTION will simply call disable() but hold the interrupt mask internally. The calling EXIT_KERNEL_CRITICAL_SECTION will restore the held mask.
+
+On the multicore platform obviously there is a very different implementation of these calls which stops the scheduler and cores doing bad things.
+   
+
 ### **18th Sept 2018:**
 >
 Initial changes to USB buffer memory allocation started which has some shortcomings. These are actually noted in the comments in Usbcore.c and rather than just notice the comments I set about fixing them.
