@@ -12,7 +12,7 @@ My preferred option I am going to try is make two functions ENTER_KERNEL_CRITICA
 
 On the multicore platform obviously there is a very different implementation of these calls which stops the scheduler and cores doing bad things.
 
-I have also found the problem with testsuite on the LAN78xx ethernet driver I created for the Pi3B+. The loopback mode is failing to set, reading the datasheet I may have to take the TX & RX enable lines down while I enter the mode. Anyhow it is something quirky with a couple of registers so it should be able to be fixed. 
+I have also found the problem with testsuite on the LAN78xx ethernet driver I created for the Pi3B+. The loopback mode is failing to set, reading the datasheet I may have to take the TX & RX enable lines down while I enter the mode. Anyhow it is something quirky with a couple of registers so it should be able to be fixed. It is creating an error on the testsuite but that is about the extent because you do not have the LAN7800 in loopback when using normally. 
    
 
 ### **18th Sept 2018:**
